@@ -12,7 +12,9 @@ Halaman utama interaktif berbasis **tampilan 3D** (Three.js) yang mengintegrasik
 - Adegan 3D: inti ekosistem di tengah, dihubungkan aliran partikel ke tiga objek layanan (buku, lembar jurnal + kaca pembesar, toga + medali sertifikat) yang mengorbit.
 - Klik objek / label / tombol untuk memfokuskan kamera dan membuka panel info berisi tautan ke domain layanan. Navigasi panel dengan ← / →, tutup dengan Esc.
 - Seret untuk memutar orbit, efek paralaks mengikuti kursor.
+- Banner slider 3D (coverflow) di bawah hero: 4 banner promosi, putar otomatis (jeda saat disorot/difokus), tombol, titik navigasi, geser, dan panah keyboard.
 - Kartu layanan dengan efek tilt 3D, bagian alur ekosistem, dan tentang kami.
+- Footer dengan kolom Kontak yang mengarah ke situs ketiga layanan.
 - Responsif (desktop & ponsel), menghormati `prefers-reduced-motion`, dan tetap berfungsi tanpa WebGL.
 - Tanpa proses build: Three.js disertakan secara lokal di `assets/vendor/`.
 
@@ -21,6 +23,7 @@ Halaman utama interaktif berbasis **tampilan 3D** (Three.js) yang mengintegrasik
 index.html
 assets/css/style.css
 assets/js/main.js
+assets/js/slider.js
 assets/vendor/three.module.min.js   (Three.js r170, lisensi MIT)
 ```
 
